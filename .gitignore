@@ -45,3 +45,6 @@ docker-compose.yaml
 
 .past_versions
 workspace/.bash_history
+
+# IMPACT experiment results (large; one folder per run)
+workspace/impact_experiments/results/

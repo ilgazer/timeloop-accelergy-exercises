@@ -1,0 +1,12 @@
+dse:
+  algorithm: genetic_algorithm
+  auto_bypass_on_failure: true
+  selection: nsga_ii
+  elitism: true
+  gens: 1000
+  n: 100
+  keep: 50
+  first_gen: 400
+  mh_enabled: false
+  factor_mut_prob: 0.95
+  factor_imperfect_mut_prob: 0.8

@@ -1,0 +1,18 @@
+dse:
+  algorithm: genetic_algorithm
+  auto_bypass_on_failure: false
+  selection: nsga_ii
+  elitism: true
+  gens: 1000
+  n: 100
+  keep: 50
+  first_gen: 400
+  mh_enabled: true
+  mh_convergence_rounds: 5000
+  mh_initial_beta: 1
+  mh_cooling_schedule: 1.3
+  mh_proposal_std: 0.15
+  mh_successful_rounds: 3
+  # The paper runs predate the mh_correction option. The ga-mapper now
+  # defaults it to true, so it must be switched off explicitly.
+  mh_correction: false

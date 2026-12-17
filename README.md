@@ -21,6 +21,12 @@ to a web browser of your choice to access the workspace.
 - Option3: if you have access to docker GUI app (e.g., Kitematic for docker temrinal), try open the web page there with the token
 
 
+## IMPACT experiments
+
+`workspace/impact_experiments/` reproduces the eyeriss experiments of the IMPACT paper from a Jupyter notebook.
+It needs the image built from `accelergy-timeloop-infrastructure` with its `impact` submodules; see
+`docker-compose.impact.yaml.template` and `workspace/impact_experiments/README.md`.
+
 ## Native Installation
 
 Please find the instructions for native installations of the tools needed [here](https://timeloop.csail.mit.edu/installation)

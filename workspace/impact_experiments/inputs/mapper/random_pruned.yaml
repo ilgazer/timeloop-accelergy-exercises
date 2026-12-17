@@ -1,0 +1,10 @@
+mapper:
+  optimization_metrics: [ energy, delay ]
+  live_status: False
+  num_threads: 1
+  timeout: 1000000000
+  search_size: 100000000
+  victory_condition: 1000000000
+  algorithm: random_pruned
+  log_suboptimal: True
+  log_stats: True

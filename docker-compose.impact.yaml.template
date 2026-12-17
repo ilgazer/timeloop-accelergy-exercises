@@ -1,0 +1,32 @@
+#
+# Docker-compose file for the IMPACT experiments (workspace/impact_experiments).
+#
+# These need timeloop-ga-mapper, which is only in the image built from the
+# accelergy-timeloop-infrastructure repository with the "impact" submodules:
+#
+#    % cd accelergy-timeloop-infrastructure
+#    % make build-amd64        # tags timeloopaccelergy/accelergy-timeloop-infrastructure:latest-amd64
+#
+# Then, in this directory:
+#
+#    1) cp docker-compose.impact.yaml.template docker-compose.impact.yaml
+#    2) Set USER_UID and USER_GID below to your own (id -u, id -g)
+#    3) docker compose -f docker-compose.impact.yaml up
+#    4) Open the 127.0.0.1 URL that is printed, then
+#       impact_experiments/impact_experiments.ipynb
+#
+# To use an image with another tag:  IMPACT_IMAGE=<image:tag> docker compose ...
+#
+
+services:
+  impact:
+    hostname: impact
+    image: ${IMPACT_IMAGE:-timeloopaccelergy/accelergy-timeloop-infrastructure:latest-amd64}
+    ports:
+      - "8888:8888"
+    volumes:
+      - ./workspace:/home/workspace
+    environment:
+      - USER_UID=1000
+      - USER_GID=1000
+      # - JUPYTER_SWITCHES=--NotebookApp.token=''
